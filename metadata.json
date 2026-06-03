@@ -1,0 +1,6 @@
+{
+  "name": "Академия 1С:Предприятие 8",
+  "description": "Интерактивный академический учебный курс для подготовки к сдаче экзаменов 1С:Профессионал и 1С:Специалист с ИИ-симулятором и консультациями.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
